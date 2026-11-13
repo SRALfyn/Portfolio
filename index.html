@@ -38,7 +38,7 @@
         <div>
           <ul class="nav-links">
             <li><a id="projectsS" data-i18n="nav.projects" href="#projects">Projects</a></li>
-            <!-- <li><a id="toolsS" data-i18n="nav.tools" href="#tools">Tools</a></li> -->
+            <li><a id="toolsS" data-i18n="nav.tools" href="#tools">Tools</a></li>
             <li><a id="insightsS" data-i18n="nav.insights" href="#insights">Performance Guide</a></li>
             <li><a id="experienceS" data-i18n="nav.experience" href="#experience">Experience</a></li>
             <li><a id="contactT" data-i18n="nav.contact" href="#contact">Contact</a></li>
@@ -57,7 +57,7 @@
         </button>
         <ul class="menu-links">
           <li><a id="projectsSS" data-i18n="nav.projects" href="#projects">Projects</a></li>
-          <!-- <li><a id="toolsSS" data-i18n="nav.tools" href="#tools">Tools</a></li> -->
+          <li><a id="toolsSS" data-i18n="nav.tools" href="#tools">Tools</a></li>
           <li><a id="insightsSS" data-i18n="nav.insights" href="#insights">Performance Guide</a></li>
           <li><a id="experienceSS" data-i18n="nav.experience" href="#experience">Experience</a></li>
           <li><a id="contactTT" data-i18n="nav.contact" href="#contact">Contact</a></li>
@@ -87,6 +87,7 @@
               <img src="./assets/steam.webp" alt="Steam" class="platform-icon" />
               <img src="./assets/playstore.png" alt="Google Play" class="platform-icon" />
               <img src="./assets/itch_red.webp" alt="Itch.io" class="platform-icon" />
+              <img src="./assets/fortnite_logo.png" alt="Fortnite" class="platform-icon" />
             </div>
           </div>
           <div class="profile-info-box">
@@ -744,11 +745,15 @@
             <img src="./assets/itch_red.webp" alt="" class="btn-icon" loading="lazy" />
             Itch.io Releases
           </a>
+          <a id="FortniteIslandBtn" href="https://www.fortnite.com/@gohde/9909-4088-0093" target="_blank"
+            rel="noopener noreferrer" class="btn btn-color-2 all-games-btn">
+            <img src="./assets/fortnite_logo.png" alt="" class="btn-icon" loading="lazy" />
+            Fortnite Island
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- Tools section temporarily disabled.
     <section id="tools">
       <p id="ToolsSubtitle" class="section__text__p1">Workflow &amp; Automation</p>
       <h2 id="ToolsTitle" class="title">Tools</h2>
@@ -761,7 +766,7 @@
               <div class="flip-card-inner">
                 <div class="flip-card-front">
                   <div class="article-container">
-                    <img src="./assets/float_bp_1.webp" alt="Tool 1 Preview" class="showcase-image" loading="lazy" />
+                    <img src="./assets/Tool_Painterly.png" alt="Painterly tool preview" class="showcase-image" loading="lazy" />
                   </div>
                   <div class="card-front-content">
                     <div class="project-title-container">
@@ -775,14 +780,16 @@
                       </p>
                     </div>
                     <p id="tool1Desc" class="card-front-desc">
-                      An Unreal Engine editor plugin that automates painterly texture generation through a signed-in ChatGPT web session without requiring the OpenAI API. Handles batch processing, texture importing, optional asset reference replacement, and dominant-color material adjustments to reduce repetitive work in the asset pipeline.
+                      An Unreal Engine editor plugin that automates painterly texture generation through a signed-in ChatGPT web session without requiring the OpenAI API. Includes materials and post-process materials, batch processing, texture importing, optional asset reference replacement, and dominant-color adjustments to streamline asset workflows.
                     </p>
+                    <!--
                     <div class="btn-container">
                       <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-color-2 project-btn">
                         <img src="./assets/github.png" alt="" class="btn-icon" loading="lazy" />
                         GitHub
                       </a>
                     </div>
+                    -->
                   </div>
                 </div>
               </div>
@@ -794,7 +801,7 @@
               <div class="flip-card-inner">
                 <div class="flip-card-front">
                   <div class="article-container">
-                    <img src="./assets/float_bp_2.webp" alt="Tool 2 Preview" class="showcase-image" loading="lazy" />
+                    <img src="./assets/Tool_MainMenu.png" alt="Main menu tool preview" class="showcase-image" loading="lazy" />
                   </div>
                   <div class="card-front-content">
                     <div class="project-title-container">
@@ -810,12 +817,14 @@
                     <p id="tool2Desc" class="card-front-desc">
                       A modular Unreal Engine framework designed to reduce repetitive menu and save-system development across projects. Combines Common UI-based main menus, pause menus, and settings with an extensible save architecture, targeting multiple input devices and allowing each game to define its own persistent data.
                     </p>
+                    <!--
                     <div class="btn-container">
                       <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-color-2 project-btn">
                         <img src="./assets/github.png" alt="" class="btn-icon" loading="lazy" />
                         GitHub
                       </a>
                     </div>
+                    -->
                   </div>
                 </div>
               </div>
@@ -825,8 +834,6 @@
         </div>
       </div>
     </section>
-    -->
-
     <section id="insights">
       <p id="InsightsSubtitle" class="section__text__p1">Technical Methodology</p>
       <h2 id="InsightsTitle" class="title">Performance Guide</h2>
@@ -1009,7 +1016,7 @@
       <div class="nav-links-container">
         <ul class="nav-links">
           <li><a id="projects3" data-i18n="nav.projects" href="#projects">Projects</a></li>
-          <!-- <li><a id="tools3" data-i18n="nav.tools" href="#tools">Tools</a></li> -->
+          <li><a id="tools3" data-i18n="nav.tools" href="#tools">Tools</a></li>
           <li><a id="insights3" data-i18n="nav.insights" href="#insights">Performance Guide</a></li>
           <li><a id="experience3" data-i18n="nav.experience" href="#experience">Experience</a></li>
           <li><a id="contact3" data-i18n="nav.contact" href="#contact">Contact</a></li>
