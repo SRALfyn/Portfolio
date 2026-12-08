@@ -88,7 +88,7 @@
     "#CultAchievementsDesc": "<ul><li>出展者: HNU Werkschau</li><li>新学期のためのショーケースプロジェクト</li></ul>",
     "#allGamesBtn": "<img src=\"./assets/itch_red.webp\" alt=\"\" class=\"btn-icon\" loading=\"lazy\">Itch.io配信タイトル",
     "#AllSteamBtn": "<img src=\"./assets/steam.webp\" alt=\"\" class=\"btn-icon\" loading=\"lazy\">Steam配信タイトル",
-    "#FortniteIslandBtn": "<img src=\"./assets/fortnite_logo.png\" alt=\"\" class=\"btn-icon\" loading=\"lazy\">&#12501;&#12457;&#12540;&#12488;&#12490;&#12452;&#12488; &#12450;&#12452;&#12521;&#12531;&#12489",
+    "#FortniteIslandBtn": "<img src=\"./assets/fortnite_logo.png\" alt=\"\" class=\"btn-icon\" loading=\"lazy\">&#12501;&#12457;&#12540;&#12488;&#12490;&#12452;&#12488; &#12450;&#12452;&#12521;&#12531;&#12489;&#19968;&#35239;",
     "#PlayStoreBtn": "<img src=\"./assets/playstore.png\" alt=\"\" class=\"btn-icon\" loading=\"lazy\">Google Play配信タイトル",
     "#floattitle": "<span class=\"project-subtitle-text\">義肢研究のためのMixed Reality</span>",
     "#godofaculttitle": "<span class=\"project-subtitle-text\">拡張型コミカル・ポイント＆クリック</span>",
