@@ -3,19 +3,6 @@ const originalMarkup = new Map();
 const measuredElements = new WeakSet();
 const japaneseDisclaimer = '※注記：この日本語の翻訳はサイトを読みやすくするためにツールを使用して作成されたものであり、私の現在の実際の日本語能力を反映するものではありません。';
 const englishDisclaimer = '*Note: The Japanese translation on this site was generated using tools to improve readability and does not reflect my actual current proficiency.';
-const dictionaryUrl = new URL('language.json', document.currentScript.src);
-
-let translationPromise = null;
-
-function getTranslationData() {
-  if (!translationPromise) {
-    translationPromise = fetch(dictionaryUrl).then(response => {
-      if (!response.ok) throw new Error(`Unable to load ${dictionaryUrl}`);
-      return response.json();
-    });
-  }
-  return translationPromise;
-}
 
 function resolveSelector(key) {
   return (key.startsWith('#') || key.startsWith('.') || key.startsWith('['))
@@ -308,27 +295,19 @@ function animateLanguageFlower() {
   flower.addEventListener('animationend', () => flower.remove(), { once: true });
 }
 
-async function enableLanguage() {
-  try {
-    const dictionary = await getTranslationData();
-    applyDictionary(dictionary);
-    const disclaimer = document.getElementById('language-disclaimer');
-    if (disclaimer) {
-      disclaimer.textContent = japaneseDisclaimer;
-    } else if (!sessionStorage.getItem('disclaimerShown')) {
-      showDisclaimer();
-      sessionStorage.setItem('disclaimerShown', 'true');
-    }
-  } catch (err) {
-    console.error('Failed to load language dictionary:', err);
+function enableLanguage() {
+  applyDictionary(japaneseTranslations);
+  const disclaimer = document.getElementById('language-disclaimer');
+  if (disclaimer) {
+    disclaimer.textContent = japaneseDisclaimer;
+  } else if (!sessionStorage.getItem('disclaimerShown')) {
+    showDisclaimer();
+    sessionStorage.setItem('disclaimerShown', 'true');
   }
 }
 
-window.syncLanguageLayout = async () => {
-  try {
-    const dictionary = await getTranslationData();
-    lockTranslatableDimensions(dictionary);
-  } catch (err) { }
+window.syncLanguageLayout = () => {
+  lockTranslatableDimensions(japaneseTranslations);
 };
 
 let lastViewportWidth = window.innerWidth;
@@ -355,11 +334,11 @@ window.addEventListener('load', () => {
   window.syncLanguageLayout();
 }, { once: true });
 
-languageToggle?.addEventListener('click', async () => {
+languageToggle?.addEventListener('click', () => {
   animateLanguageFlower();
   if (localStorage.getItem('language') === 'active') {
     restoreEnglish();
   } else {
-    await enableLanguage();
+    enableLanguage();
   }
 });
